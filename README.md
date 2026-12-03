@@ -33,6 +33,7 @@ Step 7:
 Select the specific frame while generating code using Anima plugin.
 
 CODE:
+```
    <!DOCTYPE html>
 <html>
 <head>
@@ -58,7 +59,7 @@ CODE:
 <img class="image" src="img/image-1.png" /></div></div>
 </body>
 </html>
-
+```
 OUTPUT:
 <img width="1108" height="823" alt="image" src="https://github.com/user-attachments/assets/5bf06607-fd63-48f6-a7f5-ff9ff864c5f7" />
 
